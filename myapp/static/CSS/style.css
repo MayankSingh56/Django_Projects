@@ -1,0 +1,35 @@
+        body {
+            background-color: #f5f6f8;
+        }
+
+        .app-title {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        .task-card {
+            background: white;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 10px;
+            box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+        }
+
+        .task-container {
+            height: 400px;
+            overflow-y: auto;
+        }
+
+        .add-task-box {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50%;
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+        }
+    
